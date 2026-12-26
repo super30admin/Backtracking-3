@@ -1,5 +1,5 @@
-# Time Complexity : O(n)
-# Space Complexity : O(h)
+# Time Complexity : O(M*N*3^L) : L is the length of the word
+# Space Complexity : O(L)
 # Did this code successfully run on Leetcode : Yes
 # Any problem you faced while coding this : No
 #Approach: 1. The prechecks make sure we don't recurse on impossible cases. Check if len of word is more than the total cells, check for each char, if board has atleast as many char as word, reverse the word if the first char count is more than the last to reduce backtrack initial calls.
